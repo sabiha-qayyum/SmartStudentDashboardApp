@@ -1,0 +1,35 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <!-- Time Slots Row -->
+    <com.google.android.material.tabs.TabLayout
+        android:id="@+id/timeTabLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+       />
+
+    <!-- Week Days Row -->
+    <com.google.android.material.tabs.TabLayout
+        android:id="@+id/dayTabLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:contentDescription="Time selection tab"
+
+        />
+
+    <!-- Subject Display -->
+    <TextView
+        android:id="@+id/subjectTextView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Subject: "
+        android:paddingTop="40dp"
+        android:textSize="18sp"
+        android:gravity="center"
+        android:contentDescription="Day selection tab"
+
+        android:textStyle="bold"/>
+</LinearLayout>
